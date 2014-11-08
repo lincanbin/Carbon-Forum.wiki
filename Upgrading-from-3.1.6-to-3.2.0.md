@@ -9,4 +9,6 @@ alter table `carbon_favorites` ADD UNIQUE `IsFavorite` (`UserID`,`Type`,`Favorit
 INSERT INTO `carbon_config` (`ConfigName`, `ConfigValue`) VALUES ('CacheOauth', ''),('DaysUsers', '0'), ('DaysPosts', '0'), ('DaysTopics', '0'), ('DaysDate', '2014-11-01');
 drop index `UserTopics` on `carbon_topics` ; 
 alter table `carbon_topics` ADD index `UserTopics` (`UserName`,`IsDel`,`LastTime`);
+drop index `UserPosts` on `carbon_posts` ; 
+alter table `carbon_posts` ADD index `UserTopics` (`UserName`,`IsDel`,`PostTime`);
 ```
