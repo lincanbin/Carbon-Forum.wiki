@@ -11,4 +11,23 @@ drop index `UserTopics` on `carbon_topics` ;
 alter table `carbon_topics` ADD index `UserTopics` (`UserName`,`IsDel`,`LastTime`);
 drop index `UserPosts` on `carbon_posts` ; 
 alter table `carbon_posts` ADD index `UserPosts` (`UserName`,`IsDel`,`PostTime`);
+
+ALTER TABLE `carbon_blogsettings` DEFAULT CHARACTER SET utf8 COLLATE utf8_general_ci;
+ALTER TABLE `carbon_favorites` DEFAULT CHARACTER SET utf8 COLLATE utf8_general_ci;
+ALTER TABLE `carbon_link` DEFAULT CHARACTER SET utf8 COLLATE utf8_general_ci;
+ALTER TABLE `carbon_log` DEFAULT CHARACTER SET utf8 COLLATE utf8_general_ci;
+ALTER TABLE `carbon_messages` DEFAULT CHARACTER SET utf8 COLLATE utf8_general_ci;
+ALTER TABLE `carbon_tags` DEFAULT CHARACTER SET utf8 COLLATE utf8_general_ci;
+ALTER TABLE `carbon_pictures` DEFAULT CHARACTER SET utf8 COLLATE utf8_general_ci;
+ALTER TABLE `carbon_postrating` DEFAULT CHARACTER SET utf8 COLLATE utf8_general_ci;
+ALTER TABLE `carbon_posts` DEFAULT CHARACTER SET utf8 COLLATE utf8_general_ci;
+ALTER TABLE `carbon_posttags` DEFAULT CHARACTER SET utf8 COLLATE utf8_general_ci;
+ALTER TABLE `carbon_roles` DEFAULT CHARACTER SET utf8 COLLATE utf8_general_ci;
+ALTER TABLE `carbon_statistics` DEFAULT CHARACTER SET utf8 COLLATE utf8_general_ci;
+ALTER TABLE `carbon_blogs` DEFAULT CHARACTER SET utf8 COLLATE utf8_general_ci;
+ALTER TABLE `carbon_topics` DEFAULT CHARACTER SET utf8 COLLATE utf8_general_ci;
+ALTER TABLE `carbon_upload` DEFAULT CHARACTER SET utf8 COLLATE utf8_general_ci;
+ALTER TABLE `carbon_users` DEFAULT CHARACTER SET utf8 COLLATE utf8_general_ci;
+ALTER TABLE `carbon_blogs` DEFAULT CHARACTER SET utf8 COLLATE utf8_general_ci;
+ALTER TABLE `carbon_vote` DEFAULT CHARACTER SET utf8 COLLATE utf8_general_ci;
 ```
