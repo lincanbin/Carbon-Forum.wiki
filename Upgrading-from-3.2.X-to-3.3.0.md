@@ -1,4 +1,4 @@
-* Backup
+* Backup files and databases. 
 
 * Download the latest version and unzip. 
 
