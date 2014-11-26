@@ -1,10 +1,10 @@
-### Backup
+* Backup
 
-### Download the latest version and unzip. 
+* Download the latest version and unzip. 
 
-### Delete the install folder that extracts from archive. 
+* Delete the install folder that extracts from archive. 
 
-### Modify the ```config.php``` file according to the original server settings. 
+* Modify the ```config.php``` file according to the original server settings. 
 
 ```php
 define('ForumLanguage', 'zh-cn');//Language: 'zh-cn' or 'en'
@@ -14,4 +14,4 @@ define('DBUser', 'root');
 define('DBPassword', '');
 ```
 
-### All files uploaded to the server and cover the original files. 
+* All files uploaded to the server and cover the original files. 
