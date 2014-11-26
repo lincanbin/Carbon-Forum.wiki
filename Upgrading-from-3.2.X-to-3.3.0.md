@@ -15,3 +15,5 @@ define('DBPassword', '');
 ```
 
 * All files uploaded to the server and cover the original files. 
+
+* Modify the ```Version``` field of ```carbon_config``` table to ```3.3.0```
