@@ -1,0 +1,3 @@
+## Generic function in common.php
+
+……
