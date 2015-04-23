@@ -16,6 +16,21 @@
 * Fixed compatibility issues in Microsoft IE when uploading images.
 * Fixed the bug that dditor does not display under Internet Explore 8 #15
 
-## Version 3.3.0（20141129）
+## Version 3.2.*（20141129）
 * Multi-Language(Chinese and English)
 * Material Design
+* Improve performance
+* Administrators can sink, rise and lock the topic.
+* Add sitemap
+* Asynchronous mode when replying to topic
+* Add the IIS ISAPI_Rewrite support
+* Avoided the Verification Code being refreshed in different pages
+* Add jQuery CDN
+* Fixed Magin Quotes in low version PHP
+* Fixed some compatibility issues in Microsoft IE
+* Fixed some compatibility issues in Firefox.
+* Asynchronous mode when creating topic. 
+* Improve the compatibility in low version of PHP.
+
+## Version 3.1.*（20141101）
+* The project migrated from ASP to PHP
