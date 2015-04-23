@@ -34,3 +34,12 @@
 
 ## Version 3.1.*（20141101）
 * The project migrated from ASP to PHP
+* Migrating a database from Access to MySQL
+* Discussions Tags based, Quora/StackOverflow like
+* High performance
+* Reasonable asynchronous design, improve the loading speed
+* Perfect draft saving mechanism
+* The modern Notification Center (currently supported and @ replies)
+
+## Version 2.*（20090716）
+* Last update of Carbon Forum ASP+Access/MSSQL Version
