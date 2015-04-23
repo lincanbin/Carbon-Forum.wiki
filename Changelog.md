@@ -2,13 +2,15 @@
 * Mobile version of forum
 * Add memcached and memcache supporting
 * Add Redis supporting
-* Per
+* Improve performance
 * Editing post supporting
+* Use more secure cookies checksum algorithm
+* Press Ctrl + Enter to submit. #26
 * Posting frequency limit. #13
 * Nginx supporting
 * Change layout of siderbar
 * Add Polish language pack
-
+* The W3C XHTML Markup Validation
 * Fool-proofing in Advanced Settings. #14
 * Fixed overflow in syntaxHighlight
 * Fixed compatibility issues in Microsoft IE when uploading images.
