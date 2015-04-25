@@ -5,6 +5,7 @@
 * Improve performance
 * Editing post supporting
 * Use more secure cookies checksum algorithm
+* Add corresponding relationship between PC page and phone page in sitemap for Baidu Search Engine
 * Press Ctrl + Enter to submit. #26
 * Posting frequency limit. #13
 * Nginx supporting
