@@ -5,8 +5,10 @@
 * Improve performance
 * Editing post supporting
 * Quoting post supporting
+* Equip independent draft box for every topics
 * Adjust style
 * Remove some emotion
+* Add a button to return to the top of the page
 * Replace with higher resolution material icons
 * Use more secure cookies checksum algorithm
 * Add corresponding relationship between PC page and phone page in sitemap for Baidu Search Engine
