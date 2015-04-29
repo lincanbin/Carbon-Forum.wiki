@@ -6,6 +6,7 @@
 * Editing post supporting
 * Quoting post supporting
 * Adjust style
+* Remove some emotion
 * Replace with higher resolution material icons
 * Use more secure cookies checksum algorithm
 * Add corresponding relationship between PC page and phone page in sitemap for Baidu Search Engine
