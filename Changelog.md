@@ -4,6 +4,9 @@
 * Add Redis supporting
 * Improve performance
 * Editing post supporting
+* Quoting post supporting
+* Adjust style
+* Replace with higher resolution material icons
 * Use more secure cookies checksum algorithm
 * Add corresponding relationship between PC page and phone page in sitemap for Baidu Search Engine
 * Press Ctrl + Enter to submit. #26
