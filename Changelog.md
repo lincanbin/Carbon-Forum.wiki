@@ -1,11 +1,15 @@
 ## Version 3.3.0（201504**）
 * Mobile version of forum
+* Site Search with autocomplete
+* Generated avatar for new user automatically
 * Add memcached and memcache supporting
 * Add Redis supporting
 * Improve performance
 * Editing post supporting
 * Quoting post supporting
 * Equip independent draft box for every topics
+* Block users
+* Add favicon
 * Adjust style
 * Remove some emotion
 * Add a button to return to the top of the page
@@ -15,6 +19,7 @@
 * Press Ctrl + Enter to submit. #26
 * Posting frequency limit. #13
 * Nginx supporting
+* Remove some emotion
 * Change layout of siderbar
 * Add Polish language pack
 * The W3C XHTML Markup Validation
