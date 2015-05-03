@@ -1,4 +1,4 @@
-## Version 3.3.0（201504**）
+## Version 3.3.0（20150503）
 * Mobile version of forum
 * Site Search with autocomplete
 * Generated avatar for new user automatically
