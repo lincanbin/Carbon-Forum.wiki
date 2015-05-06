@@ -21,7 +21,6 @@
 * Press Ctrl + Enter to submit. #26
 * Posting frequency limit. #13
 * Nginx supporting
-* Remove some emotion
 * Change layout of siderbar
 * Add Polish language pack
 * The W3C XHTML Markup Validation
